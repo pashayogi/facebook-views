@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Facebook Views Simulator</title>
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline';" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Facebook Views Simulator</h1>
+    
+    <div class="form-group">
+      <label for="url">Facebook Video URL:</label>
+      <input type="text" id="url" placeholder="https://www.facebook.com/watch/?v=...">
+    </div>
+
+    <div class="form-group">
+      <label for="views">Total Views (dibagi per worker):</label>
+      <input type="number" id="views" value="10">
+    </div>
+
+    <div class="form-group">
+      <label for="device">Emulasi Perangkat:</label>
+      <select id="device">
+        <option value="random_all">Perangkat (Acak Penuh)</option>
+        <option value="random_desktop">Desktop (Acak)</option>
+        <option value="random_mobile">Mobile (Acak)</option>
+        <option value="iPhone 14 Pro Max">Apple iPhone 14 Pro Max</option>
+        <option value="Galaxy S22 Ultra">Samsung Galaxy S22 Ultra</option>
+        <option value="Pixel 7">Google Pixel 7</option>
+      </select>
+    </div>
+
+    <div class="form-group-inline">
+      <div class="form-group">
+        <label for="workers">Jumlah Worker:</label>
+        <input type="number" id="workers" value="2">
+      </div>
+      <div class="form-group">
+        <label for="duration">Durasi Tonton (detik):</label>
+        <input type="number" id="duration" value="15">
+      </div>
+    </div>
+
+    <div class="form-group-checkbox">
+      <input type="checkbox" id="headless" checked>
+      <label for="headless">Jalankan tanpa GUI (Headless)</label>
+    </div>
+
+    <button id="start-btn">Mulai Simulasi</button>
+
+    <div class="log-container">
+      <h2>Log</h2>
+      <pre id="log-output"></pre>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
